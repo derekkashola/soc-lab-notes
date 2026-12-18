@@ -1,0 +1,13 @@
+.env
+*.key
+*.pem
+id_*
+*.pcap
+*.pcapng
+*.ova
+*.iso
+*.vmdk
+*.qcow2
+secrets/
+private/
+.DS_Store
